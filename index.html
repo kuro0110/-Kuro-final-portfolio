@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>くろく Studio 品牌官網</title>
+    <link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500&amp;family=Noto+Serif+JP:wght@500;700&amp;display=swap'><link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>くろく Studio | 日常與玩心 - 日系街頭服飾</title>
+    <!-- 引入 Google Fonts 襯線體(大標用)與無襯線體(內文用) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500&family=Noto+Serif+JP:wght@500;700&display=swap" rel="stylesheet">
+    <!-- 引入我們稍後要寫的 CSS 檔案 -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 
+      【思維 1：Block 佈局】 
+       header 作為全寬的區塊元素，在網頁最上方自然順流呈現。
+    -->
+    <header class="site-header">
+        <div class="header-container">
+            <h1 class="brand-logo">くろく <span>Studio</span></h1>
+            <nav class="site-nav">
+                <ul>
+                    <li><a href="#hero">Top</a></li>
+                    <li><a href="#lookbook">New Lookbook</a></li>
+                    <li><a href="#story">Design Story</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- 
+          【思維 2：Grid 佈局】 
+           Hero Banner 採用二維網格，將活力滿滿的揮手大圖、側邊穿搭與文字錯落排列，營造日系雜誌感。
+        -->
+        <section id="hero" class="hero-section">
+            <div class="hero-grid">
+                <!-- Grid 左大格：朝氣主圖 -->
+                <div class="grid-item item-main">
+                    <img src="logo.jpg" alt="くろく Studio 主視覺開場">
+                </div>
+                <!-- Grid 右上格：品牌精神與日文標語 -->
+                <div class="grid-item item-text">
+                    <div class="brand-intro">
+                        <h2>日常と遊び心</h2>
+                        <p class="en-sub">Stay Playful, Stay Real.</p>
+                        <p class="ch-desc">專注於寬鬆舒適、帶有獨特手繪插畫的日系街頭服飾。在平淡的日常裡，揉入一點不按牌理出牌的玩心。</p>
+                    </div>
+                </div>
+                <!-- Grid 右下兩格：欄杆穿搭與無人物光影純景圖 -->
+                <div class="grid-item item-sub1">
+                    <img src="4_2.jpg" alt="欄杆穿搭細節">
+                </div>
+                <div class="grid-item item-sub2">
+                    <!-- 無人物純景圖背景（利用 10.jpg 的光影展現空氣感） -->
+                    <img src="1.JPG" alt="公園局部光影">
+                </div>
+            </div>
+        </section>
+
+        <!-- 
+          【思維 3：Flex 佈局】 
+           新品形象特輯採用一維彈性排版，讓多張模特兒在水管隧道、草皮、鞦韆上的互動照片橫向流暢排列，
+           且在手機版能自動變成好滑動的橫向滾動列或卡片陣列。
+        -->
+        <section id="lookbook" class="lookbook-section">
+            <div class="section-title-wrap">
+                <span class="jp-title">新作のルック</span>
+                <h3>New Lookbook</h3>
+            </div>
+            
+            <div class="lookbook-flex-container">
+<!-- 卡片 1：利用 Hover 換圖功能，滑鼠移入時觸換不同視角 -->
+<div class="lookbook-card">
+<div class="card-img-wrapper">
+<img src="9.jpg" class="img-primary" alt="草皮穿搭 1">
+<img src="16.jpg" class="img-hover" alt="隧道穿搭 1">
+</div>
+<div class="card-info">
+                        <h4>少女心系列 T-shirt - Active White</h4>
+                        <p>NT$700</p>
+                    </div>
+                </div>
+
+<!-- 卡片 2 -->
+<div class="lookbook-card">
+<div class="card-img-wrapper">
+<img src="goods_3.jpg" class="img-primary" alt="隧道穿搭 2">
+<img src="goods_4.jpg" class="img-hover" alt="鞦韆穿搭 1">
+                    </div>
+                    <div class="card-info">
+                        <h4>少女心系列周邊</h4>
+                        <p>NT$400~1000</p>
+                    </div>
+                </div>
+
+<!-- 卡片 3 -->
+<div class="lookbook-card">
+<div class="card-img-wrapper">
+<img src="goods_1.jpg" class="img-primary" alt="鞦韆穿搭 2">
+<img src="goods_2.jpg" class="img-hover" alt="穿搭替換 3">
+                    </div>
+                    <div class="card-info">
+                        <h4>少女心系列周邊第二彈</h4>
+                        <p>NT$200~500</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 
+          【進階組合佈局：Grid 錯落 + 無人物背景】
+           這個區塊放大凸顯衣服背面的可愛插畫，並使用純景物圖（紅色攀爬網 2_2.jpg）作為留白與設計對比。
+        -->
+        <section id="story" class="story-section">
+            <div class="story-grid-container">
+                <!-- 左側：衣服背面插畫核心圖 -->
+                <div class="story-img-main">
+                    <img src="17.JPG" alt="服飾背面獨家可愛插畫特特寫">
+                </div>
+                <!-- 右側：無人物的攀爬網純景圖（2_2.jpg），上面疊加品牌故事文字方塊 -->
+                <div class="story-bg-texture">
+                    <img src="11.jpg" class="texture-img" alt="紅色攀爬網幾何紋理">
+                    <div class="story-text-card">
+                        <span class="tag">Design Core</span>
+                        <h3>少女の秘密</h3>
+                        <p>「衣服不僅僅是穿著，更是延伸快樂的畫布。」</p>
+                        <p class="story-sub">くろく Studio 以くろ這名少女為ip形象，衣服背面特別印上了帶有微醺藍天色調的童趣大眼少女插畫。當你向前奔跑或背對鏡頭時，也在向這世界傳遞一份無憂無慮的玩心。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 
+      【思維 1：Block 佈局】
+       Footer 作為頁尾，使用充滿夏日氣息的「淺盛夏綠」底色自然結尾，並加入右側拍立得裝飾圖。
+    -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                <h2 class="footer-brand">くろく Studio</h2>
+                <p class="copyright">&copy; 2026 Kuroku Studio. All Rights Reserved. 期末網頁設計作業專案</p>
+            </div>
+            <div class="footer-right">
+                <!-- 運用 18 張中的其中一張無人物景物照(如 9.jpg)做一個右下角的文青風小角落 -->
+                <div class="footer-polaroid">
+                    <img src="6_2.jpg" alt="生活碎片">
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
